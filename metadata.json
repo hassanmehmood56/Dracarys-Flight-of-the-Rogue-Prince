@@ -1,0 +1,6 @@
+{
+  "name": "Caraxes: Battle Above the Gods Eye",
+  "description": "Fly as Caraxes the Blood Wyrm across the stormy Stepstones and face Vhagar in an aerial dragonfire boss battle above the Gods Eye at sunset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

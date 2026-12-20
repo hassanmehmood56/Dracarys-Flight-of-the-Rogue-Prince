@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #090b10;
+    color: #f3ece1;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    font-family: "Palatino Linotype", "Book Antiqua", "Iowan Old Style", Georgia, serif;
+  }
+}
+
+.font-display {
+  font-family: "Palatino Linotype", "Book Antiqua", "Iowan Old Style", Georgia, serif;
+  letter-spacing: 0.06em;
+}
+
+.font-num {
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-shadow-iron {
+  text-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.85),
+    0 4px 16px rgba(0, 0, 0, 0.72);
+}
+
+.text-shadow-ember {
+  text-shadow:
+    0 2px 0 rgba(12, 4, 4, 0.92),
+    0 0 18px rgba(217, 72, 34, 0.45);
+}
+
+.hud-bar-bevel {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 178, 0.22),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.55),
+    0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.btn-valyrian {
+  background: linear-gradient(180deg, #9f1d20 0%, #6e1114 60%, #4d0a0c 100%);
+  border: 1px solid #d79c4a;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 219, 158, 0.42),
+    inset 0 -2px 0 rgba(36, 4, 5, 0.85),
+    0 6px 24px rgba(0, 0, 0, 0.65);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), filter 140ms ease, box-shadow 140ms ease;
+}
+
+.btn-valyrian:hover {
+  filter: brightness(1.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 185, 0.58),
+    inset 0 -2px 0 rgba(36, 4, 5, 0.9),
+    0 8px 30px rgba(185, 38, 28, 0.48);
+  transform: translateY(-1px);
+}
+
+.btn-valyrian:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.btn-valyrian:focus-visible {
+  outline: 2px solid #f0be6a;
+  outline-offset: 3px;
+}
+
+.btn-iron {
+  background: linear-gradient(180deg, #272221 0%, #171313 100%);
+  border: 1px solid rgba(196, 156, 98, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 235, 200, 0.14),
+    0 4px 16px rgba(0, 0, 0, 0.6);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms ease, background 140ms ease;
+}
+
+.btn-iron:hover {
+  border-color: rgba(226, 180, 108, 0.85);
+  background: linear-gradient(180deg, #352b28 0%, #1f1918 100%);
+  transform: translateY(-1px);
+}
+
+.btn-iron:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.btn-iron:focus-visible {
+  outline: 2px solid #f0be6a;
+  outline-offset: 2px;
+}
+
+.modal-plate {
+  background: linear-gradient(180deg, rgba(24, 15, 16, 0.95) 0%, rgba(12, 9, 10, 0.97) 100%);
+  border: 1px solid rgba(206, 158, 88, 0.52);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 172, 0.2),
+    inset 0 0 0 3px rgba(0, 0, 0, 0.45),
+    0 24px 64px rgba(0, 0, 0, 0.82);
+}
